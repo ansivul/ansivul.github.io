@@ -1,4 +1,4 @@
-# IsBe — личная лаборатория Андрея Сичевого
+# IsBe — личная лаборатория AnSi
 
 [Сайт на GitHub Pages](https://ansivul.github.io/)
 
