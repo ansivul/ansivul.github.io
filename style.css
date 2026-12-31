@@ -63,9 +63,15 @@ section,section+section{border:0;border-top:var(--line);padding:18px 0 0}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.brand svg{transition:none!important;animation:none!important}}
 
 .brand{font:700 35px/1 Lora,Georgia,serif;letter-spacing:-2px;gap:8px}
-.brand svg{width:46px;height:46px;transition:transform .7s ease}
-.brand:is(:hover,:focus-visible,:active) svg{transform:rotate(135deg);animation:spin 7s linear .7s infinite}
-@keyframes spin{from{transform:rotate(135deg)}to{transform:rotate(495deg)}}
+.brand svg{width:49px;height:49px;transform-origin:44% 78%;transition:transform .38s ease}
+.brand .eye{fill:#f7f2e9;transform-origin:23px 15px;transition:fill .25s}
+.brand:is(:hover,:focus-visible,:active) svg{transform:rotate(-8deg)}
+.brand:is(:hover,:focus-visible,:active) .eye{fill:#d4ff48;animation:blink .72s ease-in-out}
+@keyframes blink{0%,33%,59%,78%,100%{transform:scaleY(1)}46%,89%{transform:scaleY(.08)}}
+@media(prefers-reduced-motion:reduce){
+ .brand:is(:hover,:focus-visible,:active) svg{transform:none}
+ .brand .eye{animation:none!important;transition:none}
+}
 .about p:first-child,.end p:first-of-type{font:400 clamp(22px,2.1vw,27px)/1.38 Lora,Georgia,serif;letter-spacing:-.025em;text-wrap:pretty}
 .about p+p,.end p+p,.grid p,.work>p{font-size:clamp(18px,1.52vw,20px);line-height:1.54;color:#4e463c;text-wrap:pretty}
 .end p+p{margin-top:16px}
